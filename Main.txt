@@ -1,0 +1,49 @@
+## TERMS OF SERVICE AND END-USER LICENSE AGREEMENT
+Last Updated:Not now
+Please read this Agreementarefully before using the software or services. By accessing or using the platform, you agree to be bound by these terms.
+## 1. License Grant
+
+* Scope: We grant you a revocable, non-exclusive, non-transferable, limited license.
+* Purpose: This license is strictly for your personal or internal business use.
+* Devices: You may use this software only on compatible devices you own or control.
+
+## 2. Intellectual Property
+
+* Ownership: We retain all rights, titles, and interests in the software and services.
+* Protection: The platform is protected by copyright, trademark, and intellectual property laws.
+* Restrictions: You may not copy, modify, reverse engineer, or decompile the software.
+
+## 3. User Accounts
+
+* Accuracy: You must provide accurate and complete information when creating an account.
+* Security: You are entirely responsible for maintaining the confidentiality of your password.
+* Age: You must be at least [13/18] years old to create an account.
+
+## 4. Acceptable Use
+
+* No Abuse: You agree not to misuse, hack, or disrupt the integrity of our services.
+* No Scraping: Automated scraping, crawling, or data harvesting is strictly prohibited.
+* Compliance: You must comply with all local, state, national, and international laws.
+
+## 5. Termination
+
+* Our Right: We reserve the right to suspend or terminate your access at any time.
+* Cause: Termination may occur without notice for violations of this agreement.
+* Effect: Upon termination, your right to use the software ceases immediately.
+
+## 6. Limitation of Liability
+
+* As-Is: The service is provided "as is" without warranties of any kind.
+* Damages: We are not liable for any indirect, incidental, or consequential damages.
+* Cap: Our total liability shall not exceed the amount you paid us in the last 12 months.
+
+## 7. Governing Law
+
+* Jurisdiction: This Agreement is governed by the laws of [Your Country/State].
+* Disputes: Any legal action must be brought in the courts located in [Your City/Region].
+
+## 8. Changes to This Agreement
+
+* Updates: We may modify these terms at any time.
+* Notice: We will notify you of major changes by posting the new terms online.
+* Acceptance: Continued use of the service means you accept the updated
